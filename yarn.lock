@@ -10318,7 +10318,7 @@ __metadata:
     react-text-transition: "npm:^1.3.0"
     react-use: "npm:^17.5.0"
     react-virtualized-auto-sizer: "npm:^1.0.24"
-    react-virtuoso: "npm:^2.13.1"
+    react-virtuoso: "npm:^4.18.1"
     recharts: "npm:^2.12.1"
     rrweb: "workspace:*"
     rudder-sdk-js: "npm:2.20.0"
@@ -24555,24 +24555,6 @@ __metadata:
     json-schema-to-ts: "npm:1.6.4"
     ts-morph: "npm:12.0.0"
   checksum: 10/69d9b0a4b1edd4dec767c512963a2000563c3923ce4343bf6f12bcfb30c8689338eb6216ab16d52f5ff16d4839fcc53ae6d4898a02582db8359d1ead5abd4cf1
-  languageName: node
-  linkType: hard
-
-"@virtuoso.dev/react-urx@npm:^0.2.12":
-  version: 0.2.13
-  resolution: "@virtuoso.dev/react-urx@npm:0.2.13"
-  dependencies:
-    "@virtuoso.dev/urx": "npm:^0.2.13"
-  peerDependencies:
-    react: ">=16"
-  checksum: 10/75ec098a991807b6e963e642c16a9fb03fc25bdfb7e1d46d845f2f912362b2652ec5e22a79c563c9d77548b0345262eca4238585e8f9402077a909657208c933
-  languageName: node
-  linkType: hard
-
-"@virtuoso.dev/urx@npm:^0.2.12, @virtuoso.dev/urx@npm:^0.2.13":
-  version: 0.2.13
-  resolution: "@virtuoso.dev/urx@npm:0.2.13"
-  checksum: 10/9dec1fec47f8cc2eac95f6a2962e5c46468482fc333f8e85f779aef08fbbbedd298c30fe6647b4873df48cf7c85657c73e9f4e414cd78b832307ba901dbc5dfc
   languageName: node
   linkType: hard
 
@@ -55691,16 +55673,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-virtuoso@npm:^2.13.1":
-  version: 2.13.1
-  resolution: "react-virtuoso@npm:2.13.1"
-  dependencies:
-    "@virtuoso.dev/react-urx": "npm:^0.2.12"
-    "@virtuoso.dev/urx": "npm:^0.2.12"
+"react-virtuoso@npm:^4.18.1":
+  version: 4.18.1
+  resolution: "react-virtuoso@npm:4.18.1"
   peerDependencies:
-    react: ">=16 || >=17 || >= 18"
-    react-dom: ">=16 || >=17 || >= 18"
-  checksum: 10/b32dd62a6c9b72b927d971461e49d014abff6902746748278c992d1df46dba0eeab404c53f63e634d63c1d22964d76c47ec0db704d887b83b7680402eb943fd7
+    react: ">=16 || >=17 || >= 18 || >= 19"
+    react-dom: ">=16 || >=17 || >= 18 || >=19"
+  checksum: 10/82e56c2db4d110d6a04942c0b084a89c2d0426b872e85b8497425256ddc751aba964d6b2b68b4d35e16bd43b6b9b9af6e554a8083e52ad3a4bfaa66a03c85b35
   languageName: node
   linkType: hard
 
