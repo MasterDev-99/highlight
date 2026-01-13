@@ -19,7 +19,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Install Doppler
               run: |
                   sudo rpm --import 'https://packages.doppler.com/public/cli/gpg.DE2A7741A397C129.key'
@@ -42,7 +42,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Install Doppler
               run: |
                   sudo rpm --import 'https://packages.doppler.com/public/cli/gpg.DE2A7741A397C129.key'
@@ -102,7 +102,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Install Doppler
               run: |
                   sudo rpm --import 'https://packages.doppler.com/public/cli/gpg.DE2A7741A397C129.key'
@@ -144,7 +144,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Install Doppler
               run: |
                   sudo rpm --import 'https://packages.doppler.com/public/cli/gpg.DE2A7741A397C129.key'
@@ -192,7 +192,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Install Doppler
               run: |
                   sudo rpm --import 'https://packages.doppler.com/public/cli/gpg.DE2A7741A397C129.key'
@@ -234,7 +234,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Install Doppler
               run: |
                   sudo rpm --import 'https://packages.doppler.com/public/cli/gpg.DE2A7741A397C129.key'
@@ -270,7 +270,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Install Doppler
               run: |
                   sudo rpm --import 'https://packages.doppler.com/public/cli/gpg.DE2A7741A397C129.key'
@@ -306,7 +306,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Check out the repo
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
 
             - name: Login to Docker Hub
               uses: docker/login-action@v3
@@ -463,7 +463,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Check out the repo
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
 
             - name: Login to Docker Hub
               uses: docker/login-action@v3
@@ -518,7 +518,7 @@ jobs:
               uses: aws-actions/amazon-ecr-login@v2
 
             - name: Check out the repo
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - uses: dorny/paths-filter@v2
               id: filter
               with:
@@ -583,7 +583,7 @@ jobs:
               uses: aws-actions/amazon-ecr-login@v2
 
             - name: Check out the repo
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - uses: dorny/paths-filter@v2
               id: filter
               with:

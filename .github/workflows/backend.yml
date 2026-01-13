@@ -12,7 +12,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Setup Go
               uses: actions/setup-go@v5
               with:
@@ -24,7 +24,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Setup Go
               uses: actions/setup-go@v5
               with:
@@ -54,7 +54,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Setup Go
               uses: actions/setup-go@v5
               with:
@@ -81,7 +81,7 @@ jobs:
         runs-on: codebuild-highlight-github-actions-runner-${{ github.run_id }}-${{ github.run_attempt }}-arm-3.0-large
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Setup Go
               uses: actions/setup-go@v5
               with:
@@ -130,7 +130,7 @@ jobs:
             ENVIRONMENT: 'test'
         steps:
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v6
             - name: Setup Go
               uses: actions/setup-go@v5
               with:
